@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Medical Assistant",
+  "description": "Integrated AI healthcare assistant, medical knowledge base, daily habit tracker, and medication reminder platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
